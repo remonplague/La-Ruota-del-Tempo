@@ -2134,3 +2134,7 @@ html.rdt-skin .rdt-code pre { margin: 0; padding: 18px 20px; max-height: 520px; 
 html.rdt-skin .rdt-code-cp { position: absolute; top: 8px; right: 8px; display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border: 1px solid var(--gold2); background: var(--bg2); color: var(--gold); font: 12px var(--f-sc); letter-spacing: .1em; cursor: pointer; }
 html.rdt-skin .rdt-code-cp:hover { background: var(--gold); color: var(--desk); }
 html.rdt-skin .rdt-def { align-content: start; }
+/* numeri in cifre allineate: Marcellus disegna lo zero come una O */
+html.rdt-skin body { font-feature-settings: "liga", "kern", "lnum" !important; font-variant-numeric: lining-nums; }
+html.rdt-skin .rdt-aj-n, html.rdt-skin .rdt-census .rdt-cen dd, html.rdt-skin .rdt-cen-big b, html.rdt-skin .rdt-ab b, html.rdt-skin .rdt-wands-top b, html.rdt-skin .rdt-ov-big b, html.rdt-skin .rdt-bul-band b, html.rdt-skin .rdt-idx-f b, html.rdt-skin .rdt-roll strong, html.rdt-skin .rdt-bul-h b, html.rdt-skin .rdt-owl-n, html.rdt-skin .rdt-alm-day b, html.rdt-skin .rdt-chap-card i { font-family: var(--f-body) !important; font-weight: 500 !important; font-variant-numeric: lining-nums; }
+html.rdt-skin .rdt-alm dl > div { grid-template-columns: 108px 1fr; }

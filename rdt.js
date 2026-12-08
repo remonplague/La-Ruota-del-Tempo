@@ -416,7 +416,7 @@
       return Promise.all(more).then(function (r) {
         r.forEach(function (x) { list = list.concat(x); });
         return list.map(function (t) {
-          return { t: String(t.id), title: t.title, desc: t.desc, mid: String((t.info && t.info.start && t.info.start.id) || ""), player: (t.info && t.info.start && t.info.start.name) || "", date: (t.info && t.info.start && t.info.start.date) || "", sec: f, status: SHEETS[f], pinned: t.info && t.info.pinned };
+          return { t: String(t.id), title: unHtml(t.title || ""), desc: unHtml(t.desc || ""), mid: String((t.info && t.info.start && t.info.start.id) || ""), player: (t.info && t.info.start && t.info.start.name) || "", date: (t.info && t.info.start && t.info.start.date) || "", sec: f, status: SHEETS[f], pinned: t.info && t.info.pinned };
         });
       });
     }).catch(function () { return []; });
@@ -1679,7 +1679,7 @@
     return api("/api.php?f=" + f).then(function (j) {
       return (j.threads || []).map(function (t) {
         var i = t.info || {};
-        return { t: String(t.id), title: t.title || "", desc: t.desc || "", f: String(f), last: Date.parse(i.last && i.last.date) || 0, lastBy: (i.last && i.last.name) || "", status: i.status || "", pinned: +i.pinned || 0 };
+        return { t: String(t.id), title: unHtml(t.title || ""), desc: unHtml(t.desc || ""), f: String(f), last: Date.parse(i.last && i.last.date) || 0, lastBy: (i.last && i.last.name) || "", status: i.status || "", pinned: +i.pinned || 0 };
       });
     }).catch(function () { return []; });
   }
@@ -2149,7 +2149,7 @@
   function chapters() {
     if (CHAPS) return CHAPS;
     CHAPS = api("/api.php?f=" + S.manuale).then(function (j) {
-      return (j.threads || []).map(function (t) { return { t: String(t.id), title: t.title || "", desc: t.desc || "", no: chapNo(t.desc) }; })
+      return (j.threads || []).map(function (t) { var de = unHtml(t.desc || ""); return { t: String(t.id), title: unHtml(t.title || ""), desc: de, no: chapNo(de) }; })
         .filter(function (x) { return x.no; }).sort(function (a, b) { return a.no - b.no; });
     }).catch(function () { return []; });
     return CHAPS;
