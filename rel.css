@@ -1855,6 +1855,7 @@ html.rel-skin .container {
   box-shadow: inset 0 0 0 7px var(--bg), inset 0 0 0 8px color-mix(in srgb, var(--gold) 45%, transparent), inset 0 0 120px rgba(0, 0, 0, .35), 0 0 0 4px rgba(0, 0, 0, .25), 0 40px 100px rgba(0, 0, 0, .65) !important;
 }
 html.rel-skin.rel-giorno .container { box-shadow: inset 0 0 0 7px var(--bg), inset 0 0 0 8px color-mix(in srgb, var(--gold) 50%, transparent), inset 0 0 120px rgba(120, 80, 30, .18), 0 0 0 4px rgba(0, 0, 0, .3), 0 40px 100px rgba(0, 0, 0, .6) !important; }
+html.rel-skin .container:not(:has(#rel-mast))::before, html.rel-skin .container:not(:has(#rel-mast))::after { content: none !important; }
 html.rel-skin .container::before { content: "" !important; position: absolute !important; left: 60px; right: 60px; top: 16px; height: 14px; background: var(--meander) repeat-x !important; opacity: .55; pointer-events: none; inset: 16px 60px auto 60px !important; border: 0 !important; }
 html.rel-skin .container::after { content: "" !important; position: absolute; left: 60px; right: 60px; bottom: 16px; height: 14px; background: var(--meander) repeat-x; opacity: .55; pointer-events: none; }
 html.rel-skin .rel-corner { position: absolute; z-index: 2; width: 112px; height: 112px; color: var(--gold); opacity: .8; pointer-events: none; }
@@ -1980,6 +1981,7 @@ html.rel-skin .rel-chip.is-red { color: var(--red) !important; border-color: col
 html.rel-skin .rel-aj-n, html.rel-skin .rel-cen-big b, html.rel-skin .rel-ov-big b, html.rel-skin .rel-bul-band b, html.rel-skin .rel-idx-f b, html.rel-skin .rel-bul-h b, html.rel-skin .rel-chap-card i { font-variant-numeric: lining-nums; }
 
 /* ---------- la bacheca del caso ---------- */
+html.rel-skin .rel-board > *, html.rel-skin .rel-case > *, html.rel-skin .rel-map-g > *, html.rel-skin .rel-trio > * { min-width: 0; }
 html.rel-skin .rel-case { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 26px; align-items: start; margin: 0 0 44px; }
 html.rel-skin .rel-board { position: relative; display: grid; grid-template-columns: 1fr 1.35fr .8fr; grid-template-areas: "pol clip map" "pol clip sti" "tik clip key"; gap: 22px 26px; padding: 64px 30px 34px; min-height: 540px; border: 14px solid transparent; border-radius: 6px; background: var(--cork), radial-gradient(ellipse at 50% 30%, #6e4a2a, #4a2f19 70%) padding-box, linear-gradient(135deg, #7a5230, #3e2614 40%, #6b4527 60%, #2f1c0e) border-box; box-shadow: inset 0 0 40px rgba(0, 0, 0, .55), 0 2px 0 rgba(255, 255, 255, .05), 0 30px 60px -20px rgba(0, 0, 0, .8); }
 html.rel-skin:not(.rel-giorno) .rel-board { background: var(--cork), radial-gradient(ellipse at 50% 30%, #3a2a1f, #1f150e 75%) padding-box, linear-gradient(135deg, #5a3b22, #22140a 40%, #4b311b 60%, #1a0f07) border-box; }
@@ -2009,7 +2011,7 @@ html.rel-skin .rel-hero-lede p { margin: 0 0 8px; }
 html.rel-skin .rel-hero-lede > p:first-child::first-letter { float: left; margin: 4px 7px 0 0; font: 700 46px/.8 var(--f-black); color: #8b1d15; }
 html.rel-skin .rel-clipping .rel-btn { margin-top: 12px; display: inline-flex; align-items: center; gap: 8px; border-color: #8b1d15 !important; color: #8b1d15 !important; background: none !important; }
 html.rel-skin .rel-clipping .rel-btn:hover { background: #8b1d15 !important; color: #fff !important; }
-html.rel-skin .rel-mapbit { grid-area: map; align-self: start; height: 150px; margin-top: 10px; background: url("https://images.unsplash.com/photo-1473163928189-364b2c4e1135?w=500&q=60&auto=format&fit=crop") center / cover; filter: sepia(.5); transform: rotate(5deg); box-shadow: 0 14px 24px -10px rgba(0, 0, 0, .7); clip-path: polygon(3% 4%, 30% 0, 60% 5%, 96% 1%, 100% 40%, 95% 70%, 99% 96%, 60% 100%, 28% 95%, 0 99%, 4% 60%, 0 30%); }
+html.rel-skin .rel-mapbit { grid-area: map; align-self: start; width: 100%; height: 150px; margin-top: 10px; background: url("https://images.unsplash.com/photo-1473163928189-364b2c4e1135?w=500&q=60&auto=format&fit=crop") center / cover; filter: sepia(.5); transform: rotate(5deg); box-shadow: 0 14px 24px -10px rgba(0, 0, 0, .7); clip-path: polygon(3% 4%, 30% 0, 60% 5%, 96% 1%, 100% 40%, 95% 70%, 99% 96%, 60% 100%, 28% 95%, 0 99%, 4% 60%, 0 30%); }
 html.rel-skin .rel-mapbit-x { position: absolute; left: 52%; top: 44%; color: #c4261d; font: 700 30px/1 var(--f-hand); text-shadow: 0 0 6px rgba(255, 255, 255, .6); }
 html.rel-skin .rel-mapbit small { position: absolute; left: 30%; top: 66%; color: #c4261d; font: 700 22px/1 var(--f-hand); transform: rotate(-8deg); }
 html.rel-skin .rel-sticky { grid-area: sti; align-self: start; padding: 22px 14px 16px; background: linear-gradient(180deg, #fff6a8, #f6e46e); color: #3b3122; font: 600 21px/1.15 var(--f-hand); transform: rotate(-3deg); box-shadow: 0 16px 20px -12px rgba(0, 0, 0, .7); }
@@ -2036,7 +2038,7 @@ html.rel-skin .rel-device { position: relative; padding: 16px 16px 20px; border-
 @keyframes rel-holo2 { to { background-position: 0 0, 100% 100%; } }
 html.rel-skin .rel-device::before { content: ""; position: absolute; left: 22px; right: 22px; top: 8px; height: 46%; border-radius: 26px 26px 60% 60% / 26px 26px 30px 30px; background: linear-gradient(180deg, rgba(255, 255, 255, .45), transparent); pointer-events: none; }
 html.rel-skin .rel-dev-top { position: relative; z-index: 1; display: flex; align-items: center; gap: 8px; padding: 2px 8px 10px; color: #2b1d4a; }
-html.rel-skin .rel-dev-top b { font: 700 14px/1 var(--f-sc); letter-spacing: .2em; text-transform: uppercase; }
+html.rel-skin .rel-dev-top b { color: #2b1d4a !important; font: 700 14px/1 var(--f-sc); letter-spacing: .2em; text-transform: uppercase; }
 html.rel-skin .rel-dev-top i { margin-left: auto; font: 400 11px/1 var(--f-type); font-style: normal; opacity: .7; }
 html.rel-skin .rel-dev-led { width: 9px; height: 9px; border-radius: 50%; background: #33ff99; box-shadow: 0 0 8px #33ff99, inset 0 0 2px #fff; animation: rel-blink 2.4s steps(2) infinite; }
 html.rel-skin .rel-dev-screen { position: relative; z-index: 1; display: grid; gap: 7px; padding: 14px 14px 12px; border-radius: 14px; background: radial-gradient(ellipse at 50% 0, #123446, #06141e 80%); border: 3px solid rgba(43, 29, 74, .55); box-shadow: inset 0 0 22px rgba(0, 0, 0, .8), 0 1px 0 rgba(255, 255, 255, .5); color: #8ff0ff; font: 400 14px/1.25 var(--f-type); text-shadow: 0 0 6px rgba(143, 240, 255, .6); overflow: hidden; }
@@ -2104,7 +2106,7 @@ html.rel-skin .rel-acts time { font: 400 12px/1 var(--f-type) !important; color:
 /* ---------- la carta dei Cercatori ---------- */
 html.rel-skin .rel-map { margin: 0 0 50px; }
 html.rel-skin .rel-map-g { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(260px, 1fr); gap: 28px; align-items: start; }
-html.rel-skin .rel-map-sheet { position: relative; padding: 18px; border-radius: 3px; background: linear-gradient(135deg, #6b4527, #3e2614 45%, #5e3c21 55%, #2f1c0e); box-shadow: inset 0 0 0 2px rgba(255, 220, 150, .2), 0 30px 60px -24px rgba(0, 0, 0, .9); }
+html.rel-skin .rel-map-sheet { position: relative; width: 100%; box-sizing: border-box; min-width: 0; padding: 18px; border-radius: 3px; background: linear-gradient(135deg, #6b4527, #3e2614 45%, #5e3c21 55%, #2f1c0e); box-shadow: inset 0 0 0 2px rgba(255, 220, 150, .2), 0 30px 60px -24px rgba(0, 0, 0, .9); }
 html.rel-skin .rel-map-sheet::before { content: ""; position: absolute; inset: 9px; border: 1px solid rgba(255, 220, 150, .35); pointer-events: none; }
 html.rel-skin .rel-corner-s { position: absolute; z-index: 3; width: 34px; height: 34px; background: radial-gradient(circle at 50% 50%, #fff2c0 0 2px, #c9973f 3px 7px, transparent 8px), conic-gradient(from 45deg, #d6ad5c, #7c5621, #f3d98f, #7c5621, #d6ad5c); clip-path: polygon(0 0, 100% 0, 100% 30%, 30% 30%, 30% 100%, 0 100%); }
 html.rel-skin .rel-corner-s.c-tl { left: 4px; top: 4px; }

@@ -722,7 +722,7 @@
       qa("[data-rel-wx0]").forEach(function (x) { x.textContent = w.t + "° · " + w.w; });
     }).catch(function () { qa("[data-rel-wx]").forEach(function (x) { x.textContent = "Venezia: nebbia in laguna"; }); });
     var tk = function () { var h = ""; try { h = new Date().toLocaleTimeString("it-IT", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" }); } catch (e) {} qa("[data-rel-clock]").forEach(function (x) { x.textContent = "VE " + h; }); qa("[data-rel-clock2]").forEach(function (x) { x.textContent = h; }); };
-    tk(); setInterval(tk, 30000);
+    tk(); setTimeout(tk, 900); setInterval(tk, 30000);
     /* barra compatta quando la testata esce dallo schermo */
     var mini = el("div", "rel-mini", '<a class="rel-mini-t" href="/">' + keySvg(0, "#d4a64a", "rel-mini-key") + "Relicarium</a>" + navHtml().replace('class="rel-nav"', 'class="rel-nav rel-nav-mini"'));
     d.body.appendChild(mini);
