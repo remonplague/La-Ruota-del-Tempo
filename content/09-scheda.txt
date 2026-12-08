@@ -1,0 +1,70 @@
+Il modello della scheda|Capitolo IX · Da copiare, compilare e consegnare
+#capitolo
+La scheda si consegna aprendo una nuova discussione in Schede in revisione: il titolo è il nome del personaggio, il testo è il modello qui sotto, compilato. Le righe che non servono si cancellano. Il forum legge i campi e impagina la scheda da solo.
+
+[b]Il modello[/b]
+[code]
+Nome: 
+Ritratto: https://...
+Soprannome: 
+Nazione: 
+Ruolo: 
+Ajah: 
+Classe: 
+Occupazione: 
+Casata: 
+Età: 
+Nascita: 
+Residenza: 
+Legame: 
+Citazione: 
+Volto: 
+Interpretato da: 
+
+Incanala: sì / no
+Potere: debole / media / forte / molto forte
+Affinità: 
+Talenti: 
+Flussi: 
+Blocco: 
+Doni: 
+
+Livello: 1
+PF: 
+Difesa: 
+Reputazione: 0
+Forza: 
+Destrezza: 
+Costituzione: 
+Intelligenza: 
+Saggezza: 
+Carisma: 
+Abilità: 
+Doti: 
+Armi: 
+Borsellino: 
+Inventario: 
+Cavallo: 
+Moodboard: https://..., https://...
+
+[b]Aspetto[/b]
+Come lo si riconosce in una folla.
+
+[b]Carattere[/b]
+Come si comporta, che cosa vuole, che cosa teme.
+
+[b]Storia[/b]
+Da dove viene, e come è arrivato al 979 NE.
+
+[b]Legami[/b]
+Nome di un personaggio | che cosa sono l’uno per l’altro
+[/code]
+
+[b]Come si compila[/b]
+- [b]Ritratto[/b]: l’indirizzo di un’immagine del volto scelto, verticale.
+- [b]Ruolo[/b]: quello che il personaggio è nel mondo (Novizia, Ammessa, Aes Sedai, Custode, Fanciulla della Lancia, Figlio della Luce, nobile, soldato, mercante, menestrello, cacciatore di ladri…).
+- [b]Ajah[/b]: solo per Aes Sedai (e per le Ammesse che hanno già scelto, in segreto).
+- [b]Legame[/b]: per i Custodi e le Aes Sedai legate, il nome dell’altro.
+- [b]Incanala[/b]: se c’è il dono. Con “sì” la scheda mostra la parte sul Potere Unico: i cinque Poteri (si accendono le affinità), la forza, i talenti e i flussi, che portano al Compendio.
+- [b]Legami[/b]: una riga per legame. Se il nome corrisponde a una scheda, diventa un collegamento.
+> Le schede approvate entrano nel Registro dei Fili, nelle Ajah in homepage e nel menu “Con chi entri?” dei luoghi di gioco.

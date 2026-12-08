@@ -1,0 +1,34 @@
+La Torre Bianca|Capitolo IV · Novizie, Ammesse, Aes Sedai e Custodi
+#capitolo
+La Torre Bianca è la casa delle Aes Sedai da più di tremila anni. Re e regine fingono di non averne bisogno e mandano le figlie a studiare lì. Chi gioca nella Torre gioca dentro una gerarchia precisa, piena di regole scritte e di regole che nessuno scrive.
+
+[b]Chi comanda[/b]
+- [b]L’Amyrlin Seat[/b]: la guida della Torre, eletta dal Consiglio. Porta la stola con le sette strisce: appartiene a tutte le Ajah e a nessuna.
+- [b]La Custode degli Annali[/b]: la sua mano destra.
+- [b]Il Consiglio della Torre[/b]: tre sorelle per ogni Ajah. Decidono le leggi, eleggono l’Amyrlin e, in casi gravissimi, possono deporla.
+- [b]Le capo delle Ajah[/b]: ogni Ajah ha la sua guida, spesso segreta anche alle sorelle delle altre Ajah.
+
+[b]Le sette Ajah[/b]
+Ogni Aes Sedai sceglie un’Ajah quando riceve lo scialle. L’Ajah è la sua famiglia, il suo partito e il suo scopo. Si dice che esista anche un’Ajah Nera, al servizio del Tenebroso: nella Torre, chi lo dice ad alta voce rischia grosso.
+{{ajah}}
+
+[b]Il cammino[/b]
+- [b]Novizia[/b]: veste di bianco, impara i primi flussi, pulisce, obbedisce. Entra di solito tra i quindici e i diciotto anni, a volte più grande.
+- [b]Ammessa[/b]: ha superato la prova dei tre archi. Porta l’anello del Grande Serpente sull’anulare della mano sinistra e la gonna con le sette strisce in fondo. Studia, insegna alle novizie e aspetta.
+- [b]Aes Sedai[/b]: ha superato la prova finale, ha giurato sulla Bacchetta dei Giuramenti e ha scelto la sua Ajah. Lo scialle con la frangia del colore dell’Ajah la segue ovunque, e il suo volto smette di avere un’età.
+
+[b]I Tre Giuramenti[/b]
+- Non dire parola che non sia vera.
+- Non creare armi con cui un uomo possa uccidere un altro uomo.
+- Non usare il Potere Unico come un’arma, se non contro gli Amici delle Tenebre e la Progenie dell’Ombra, o per difendere la propria vita, quella del proprio Custode o di un’altra sorella.
+> Un’Aes Sedai non può mentire. Ma può tacere, scegliere le parole e lasciare che gli altri capiscano male. Le migliori lo fanno con un sorriso.
+
+[b]I Custodi[/b]
+- Guerrieri legati a un’Aes Sedai con il legame: lei sente dove sono e come stanno; loro sono più forti, più resistenti e sentono la Progenie dell’Ombra.
+- Si addestrano nei cortili della Torre. Il loro mantello cambia colore e si confonde con quello che c’è dietro.
+- Le Verdi ne hanno spesso più di uno; le Rosse nessuno.
+
+[b]Giocare nella Torre[/b]
+- Novizie e Ammesse si giocano liberamente. Le Aes Sedai si giocano con l’approvazione dello staff: per età, forza e storia devono essere credibili.
+- L’Amyrlin, la Custode degli Annali e le sorelle del Consiglio sono personaggi dello staff.
+- Chi sa incanalare e non è della Torre (selvatiche, Sapienti, Cercavento) può essere notato, cercato, invitato. O inseguito.

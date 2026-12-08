@@ -1,0 +1,39 @@
+Creare il personaggio|Capitolo VI · Dal concetto alla scheda
+#capitolo
+Un personaggio è un filo del Disegno: viene da qualche parte, sa fare qualcosa, vuole qualcosa. La scheda serve a dirlo in modo che tutti lo capiscano.
+
+[b]1. Il concetto[/b]
+Chi è, da dove viene, che cosa vuole nel 979 NE. Una riga basta per cominciare: una novizia dei Fiumi Gemelli che non sa stare zitta; un ufficiale cairhienese che ha perso tutto nella guerra; una Fanciulla della Lancia rimasta a ovest della Dorsale.
+
+[b]2. L’origine[/b]
+Scegli il popolo da cui viene il personaggio (i dettagli sono in Popoli e origini, nel Compendio). L’origine dà un bonus a una o due abilità, una lingua e un modo di vedere il mondo.
+
+[b]3. La classe[/b]
+- [b]Algai’d’siswai[/b]: guerrieri Aiel. Dado vita d10.
+- [b]Armigero[/b]: soldati e mercenari. Dado vita d10.
+- [b]Boscaiolo[/b]: cacciatori ed esploratori. Dado vita d8.
+- [b]Nobile[/b]: casate e corti. Dado vita d8.
+- [b]Viandante[/b]: ladri, mercanti, menestrelli, spie. Dado vita d6.
+- [b]Selvatica[/b]: incanalatrici senza scuola. Dado vita d6.
+- [b]Iniziata[/b]: incanalatrici addestrate. Dado vita d4.
+Le classi di prestigio (Aes Sedai, Custode, Maestro di spada e le altre) arrivano più avanti, con la storia.
+
+[b]4. Le caratteristiche[/b]
+Distribuisci questi valori tra Forza, Destrezza, Costituzione, Intelligenza, Saggezza e Carisma: 15, 14, 13, 12, 10, 8. Il modificatore è (valore − 10) ÷ 2, arrotondato per difetto.
+
+[b]5. I numeri[/b]
+- [b]Punti ferita[/b]: il massimo del dado vita più la Costituzione al primo livello; poi metà del dado più uno, più la Costituzione, a ogni livello.
+- [b]Difesa[/b]: 10 + Destrezza + 2 per guerrieri, boscaioli e viandanti, + 1 per nobili e incanalatori. Sale di 1 ogni tre livelli.
+- [b]Reputazione[/b]: 0 per quasi tutti; 1 o 2 per nobili e Aes Sedai.
+- [b]Abilità[/b]: scegli quattro abilità tra quelle della tua classe, più quella dell’origine. Nelle abilità scelte si aggiunge il livello + 3 al tiro.
+- [b]Doti[/b]: una al primo livello, una ogni tre livelli (esempi: Allerta, Duro a morire, Lingua d’argento, Lama gemella, Occhio di falco).
+
+[b]6. Il Potere (se lo ha)[/b]
+Incanala: sì. Potere: debole, media, forte o molto forte. Affinità: uno o due tra Aria, Acqua, Fuoco, Terra e Spirito. Talenti: uno al primo livello. Flussi: tutti quelli di livello 0, più due di livello 1 del proprio talento.
+
+[b]7. Il denaro[/b]
+- Nobile: 10 corone d’oro. Armigero, Viandante: 3 corone. Boscaiolo, Iniziata: 2 corone. Selvatica: 1 corona. Algai’d’siswai: beni per 2 corone (gli Aiel non amano le monete).
+
+[b]8. La scheda[/b]
+Prenota il volto, copia il modello del capitolo IX, compilalo e aprilo come nuova discussione in Schede in revisione. Lo staff risponde lì.
+> Si parte dal livello 1. Chi vuole un personaggio più esperto (un’Aes Sedai, un ufficiale, un Custode) ne parla prima con lo staff: si può partire più in alto, con una storia che lo spieghi.

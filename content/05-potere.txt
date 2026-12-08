@@ -1,0 +1,40 @@
+Il Potere Unico|Capitolo V · Saidar, saidin, flussi e talenti
+#capitolo
+Il Potere Unico viene dalla Fonte Vera, che ha due metà: saidar, la metà femminile, e saidin, la metà maschile. Chi ha il dono tocca la Fonte, ne lascia entrare il Potere e lo intreccia in flussi. Saidar si accoglie arrendendosi; saidin si afferra e si combatte. E saidin, dalla Frattura, è contaminato.
+
+[b]Chi può incanalare[/b]
+- Poche persone nascono con il dono. Alcune possono imparare; altre toccano la Fonte da sole, senza saperlo, e se nessuno le aiuta spesso ne muoiono.
+- Le donne che imparano da sole e sopravvivono sono selvatiche: hanno un blocco, una condizione senza la quale non riescono a incanalare.
+- Gli uomini che incanalano impazziscono, prima o poi. Un personaggio maschio che incanala si gioca solo con lo staff, e la sua storia sarà una corsa contro il tempo e contro l’Ajah Rossa.
+
+[b]I cinque Poteri[/b]
+Ogni flusso è un intreccio di cinque Poteri. Ogni incanalatore ha una o più affinità, i Poteri che gli riescono naturali.
+{{elementi}}
+
+[b]Forza nel Potere[/b]
+- [b]Debole[/b]: flussi fino al terzo livello.
+- [b]Media[/b]: flussi fino al quinto livello.
+- [b]Forte[/b]: flussi fino al settimo livello.
+- [b]Molto forte[/b]: flussi fino al nono livello. Rarissimo, e lo staff lo concede solo per storie che lo reggono.
+> La forza cresce con gli anni e con lo studio, fino a un limite che è di ciascuno. Le donne si riconoscono la forza a vicenda, a occhio.
+
+[b]Talenti[/b]
+- Ogni incanalatore sceglie un talento al primo livello e un altro al quarto, all’ottavo, al dodicesimo e al sedicesimo.
+- I flussi del proprio talento si tessono normalmente. Un flusso fuori dai propri talenti costa il doppio dalla riserva.
+- Alcuni talenti sono perduti (il Viaggio, il Fuoco malefico): non si possono scegliere nel 979.
+
+[b]Tessere un flusso[/b]
+- [b]La riserva[/b]: ogni giorno un incanalatore può tessere un numero di flussi pari al suo livello più il modificatore della caratteristica chiave (Intelligenza per le iniziate, Saggezza per le selvatiche), minimo uno. I primi flussi (livello 0) non consumano la riserva.
+- [b]Il livello massimo[/b]: metà del livello del personaggio arrotondata per eccesso, e mai oltre la Forza nel Potere.
+- [b]Il tiro[/b]: quando c’è un ostacolo, un nemico o fretta, si tira 1d20 + livello + caratteristica chiave contro una CD decisa dallo staff (di solito 10 + il doppio del livello del flusso). Le affinità danno +2.
+- [b]La resistenza[/b]: chi subisce un flusso può resistere con un tiro salvezza contro CD 10 + livello del flusso + caratteristica chiave di chi lo tesse.
+
+[b]Andare oltre[/b]
+- Tessere quando la riserva è finita si chiama attingere troppo. Si tira 1d20 + Costituzione contro CD 15 + livello del flusso: se va male il flusso fallisce e si perdono 1d6 punti ferita per livello del flusso.
+- Con un 1 naturale si rischia di essere quietate: lo staff decide le conseguenze.
+
+[b]Oggetti del Potere[/b]
+- Gli angreal e i sa’angreal permettono di incanalare più Potere di quanto si potrebbe da soli. I ter’angreal fanno una cosa precisa, a volte una cosa che nessuno capisce.
+- Non si comprano: si trovano, si ricevono, si rubano. Sempre con lo staff.
+
+L’elenco completo dei flussi, con livello, talento e affinità, è nel Compendio.

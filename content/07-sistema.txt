@@ -1,0 +1,46 @@
+Il sistema di gioco|Capitolo VII · Un dado da venti e qualche regola
+#capitolo
+Il sistema è quello del gioco di ruolo ufficiale della Ruota del Tempo, ridotto all’osso per il forum. Si tira solo quando conta: quando l’esito è incerto e sbagliare ha un prezzo. Il resto si racconta.
+
+[b]Il tiro[/b]
+- Si tira 1d20, si aggiungono i bonus e si confronta il totale con una classe di difficoltà (CD). Se il totale raggiunge la CD, l’azione riesce.
+- Nel post si scrive [tira 1d20+5 cd 15 Persuasione]: il forum mostra il dado, il totale e l’esito. Il risultato dipende dal numero del messaggio, è uguale per tutti e non cambia modificando il post.
+- Un 20 naturale riesce sempre ed è un critico; un 1 naturale fallisce sempre ed è un disastro. Che cosa vuol dire, lo racconta chi gioca (o lo staff).
+- Se non si conosce la CD, la si chiede allo staff o la si lascia fuori: si tira senza, e si racconta in base al numero.
+
+[b]Le classi di difficoltà[/b]
+- [b]CD 5[/b]: facile. Lo fa quasi chiunque.
+- [b]CD 10[/b]: normale. Serve un po’ di attenzione.
+- [b]CD 15[/b]: impegnativo. Ci vuole abilità.
+- [b]CD 20[/b]: difficile. Ci vuole talento, o fortuna.
+- [b]CD 25[/b]: eroico. Le storie ne parleranno.
+- [b]CD 30[/b]: quasi impossibile.
+
+[b]I bonus[/b]
+- [b]Caratteristica[/b]: il modificatore della caratteristica adatta (Forza per spingere, Destrezza per scassinare, Carisma per mentire).
+- [b]Abilità[/b]: nelle abilità della propria classe scelte nella scheda si aggiunge il livello + 3.
+- [b]Situazione[/b]: +2 o −2 se le circostanze aiutano o ostacolano; lo staff può dare di più.
+
+[b]Tiri contrapposti[/b]
+Quando due personaggi si sfidano (un inganno contro l’intuito, un inseguimento, una gara di bevute) tirano entrambi: vince il totale più alto, in parità chi ha il bonus più alto.
+
+[b]Tiri salvezza[/b]
+- [b]Tempra[/b] (Costituzione): veleni, malattie, fatica.
+- [b]Riflessi[/b] (Destrezza): esplosioni, frane, trappole.
+- [b]Volontà[/b] (Saggezza): paura, inganni, lo sguardo di un Myrddraal, i flussi che toccano la mente.
+Al bonus della caratteristica si aggiunge metà del livello (arrotondata per difetto); +2 se la classe è forte in quel tiro.
+
+[b]Il combattimento[/b]
+- Si attacca con 1d20 + bonus d’attacco + Forza (corpo a corpo) o Destrezza (a distanza), contro la Difesa del bersaglio.
+- [b]Bonus d’attacco[/b]: pari al livello per Algai’d’siswai, Armigeri e Boscaioli; tre quarti del livello per Nobili e Viandanti; metà del livello per Iniziate e Selvatiche.
+- Se si colpisce si tira il danno dell’arma (pugnale 1d4, spada 1d8, lancia 1d8, arco lungo 1d8, ascia 1d10) e si aggiunge la Forza.
+- I combattimenti tra giocatori si giocano solo se tutti sono d’accordo; contro i personaggi dello staff, lo staff tira per loro.
+
+[b]Ferite e guarigione[/b]
+- A 0 punti ferita si cade a terra, privi di sensi. Sotto lo zero si sta morendo: senza aiuto si muore a −10.
+- Riposando si recupera un punto ferita per livello al giorno; con le cure di una Sapienza o di un guaritore, il doppio. La Guarigione delle Aes Sedai fa molto di più, ma stanca chi viene guarito.
+
+[b]Crescere[/b]
+- Si sale di livello concludendo giocate: tre giocate concluse fino al livello 5, quattro fino al 10, cinque oltre. Lo staff tiene il conto e aggiorna la scheda.
+- Eventi e trame dello staff possono dare livelli, oggetti o reputazione.
+> Le regole servono alla storia, non il contrario. Se un tiro rovinerebbe una scena bellissima, non tiratelo.
